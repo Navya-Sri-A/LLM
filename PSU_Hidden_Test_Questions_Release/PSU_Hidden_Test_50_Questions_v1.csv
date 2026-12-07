@@ -1,0 +1,51 @@
+﻿id,question,topic,split,case_type
+T001,"For undergraduate good-standing GPA thresholds, does a term GPA of exactly 2.25 together with a cumulative PSU GPA of exactly 2.00 meet both published numerical minimums?",S01,A,boundary-condition
+T002,"Under the academic-warning credit rule, may a student take 14 credits without advisor approval simply because 14 is only one credit over the stated limit?",S01,A,exception-condition
+T003,Does the supplied academic-standing guidance specify how many calendar days an advisor has to decide an academic-warning credit-overload request?,S01,A,missing-procedure-detail
+T004,"An undergraduate initially earned D+ in a course, then retook the course as Pass/No Pass and submitted the repeated-course notice. Does that combination qualify for excluding the initial D+ under the stated rule?",S02,A,conjunctive-eligibility
+T005,"Under the qualifying undergraduate repeat policy, do both the original D-range grade and the later letter grade remain visible on the transcript even if the first grade is excluded from GPA?",S02,A,distinguish-record-gpa
+T006,Does the supplied repeat-policy evidence specify a maximum number of times a student is permitted to retake the same D-graded course?,S02,A,missing-policy-detail
+T007,"Under the general PSU grading description, is a graduate Pass grade normally associated with work earning at least B-, while still being excluded from GPA?",S03,A,paired-conditions
+T008,Does auditing a course result in both degree credit and a grade included in the PSU GPA?,S03,A,conjunctive-negative
+T009,A particular course is not identified in the provided grading excerpts. Can the supplied excerpts establish whether that course offers a choice between letter grading and Pass/No Pass?,S03,A,missing-course-identity
+T010,"For the overall bachelor-degree Pass-credit cap alone, does a student with 44 Pass credits remain below the stated 45-credit maximum?",S04,A,scope-isolation
+T011,"An undergraduate has 40 Pass credits overall, including 21 among the final 45 PSU credits. Does this satisfy both numerical Pass-credit limits in the supplied policy?",S04,A,cross-condition
+T012,Does the supplied general Pass-credit policy establish whether the Computer Science department accepts a Pass grade for a specific required capstone?,S04,A,missing-major-policy
+T013,"For a regular winter-term course dropped in week three, is the published tuition refund percentage 40% before any account adjustments?",S05,A,new-threshold
+T014,"In a regular spring term, does the tuition refund schedule show 70% for a course dropped in week four?",S05,A,schedule-comparison
+T015,"A student drops a regular-term course in week three, but the original tuition amount and the account balance are not supplied. Can the final dollar amount sent to the student be calculated from the given excerpts?",S05,A,missing-numeric-inputs
+T016,"After the term has begun, does instructor permission replace the normal pre-term emailed waitlist seat-claim process for joining a class?",S06,A,time-dependent-procedure
+T017,"After classes begin, can an instructor directly enroll a waitlisted student in the course through the stated waitlist procedure?",S06,A,permission-vs-action
+T018,Does the supplied waitlist policy state a fixed number of hours within which instructors must respond to permission requests after term begins?,S06,A,missing-timing
+T019,"For a closed course with no waitlist, does the supplied registration guidance describe an instructor- or department-approved Special Registration Form as a possible route to enrollment?",S07,A,alternative-route
+T020,"If a closed course has a waitlist but the waitlist is full, does the standard waitlist option allow another student to join that full list?",S07,A,full-capacity-condition
+T021,Does the general override guidance specify whether a particular student who submits an override request at 4 p.m. will receive a decision that day?,S07,A,missing-timing
+T022,Does the published Federal Work Study enrollment rule treat six credits as meeting its minimum half-time credit threshold?,S08,A,boundary-condition
+T023,Does the supplied financial-aid guidance permit a retroactive eligibility appeal for a previously completed term under its stated appeal rule?,S08,A,retroactivity-rule
+T024,A work-study student reduces enrollment from nine to six credits. Do the supplied excerpts establish that their authorized weekly work hours must remain exactly the same?,S08,A,missing-employment-details
+T025,"For a student enrolled in seven credits, do the supplied excerpts state the exact maximum number of paid work-study hours permitted per week?",S08,A,missing-quantitative-policy
+T026,"If all published eligibility conditions for an undergraduate Incomplete are met, is assigning the I grade still a decision for the instructor rather than something the student can demand?",S09,B,discretion-vs-eligibility
+T027,"Under the stated graduate Incomplete eligibility threshold, is a current course grade of C sufficient to satisfy the minimum B- grade condition?",S09,B,different-level-threshold
+T028,"A graduate student has completed most work at B level, documents an unforeseen medical issue, and asks for an Incomplete. Does the supplied policy establish that this specific instructor has approved it?",S09,B,unobserved-approval
+T029,"While an undergraduate Incomplete remains unresolved, does its I grade count as a letter-grade contribution to the GPA?",S09,B,grade-vs-gpa
+T030,"During a regular fall term, can a course dropped by the end of week two be absent from the student’s transcript under the published rule?",S10,B,drop-vs-withdraw
+T031,"For a normal spring term, does withdrawing from a course in week four leave no transcript entry in the same way a week-one drop does?",S10,B,timeline-record
+T032,A student receiving aid withdraws from every class. Do the supplied withdrawal excerpts determine the exact dollar amount of financial aid this student must repay?,S10,B,missing-financial-facts
+T033,"If registration holds prevent access to the Registration Hub, does the withdrawal guidance allow requesting a drop or withdrawal by emailing the Registrar?",S10,B,exception-process
+T034,"Under the general bachelor-degree minimums, does a student need at least 180 total credits and at least 62 upper-division credits?",S11,B,conjunctive-credits
+T035,"Does the general bachelor-degree policy require only 20 A-F graded credits among the final 75 credits, rather than 25?",S11,B,near-miss-threshold
+T036,"A student has 190 total credits, 65 upper-division credits and a cumulative GPA of 2.3, but no details of major coursework are supplied. Can the excerpts establish that the student has fulfilled all requirements for their specific bachelor’s major?",S11,B,missing-major-conditions
+T037,Does the general bachelor-degree policy call for two college-level composition courses or approved equivalents?,S11,B,compound-requirement
+T038,"Under PSU semester-to-quarter conversion, would a five-semester-credit course be recorded as exactly five PSU quarter credits?",S12,B,unit-conversion
+T039,"Under the transfer rules, do four credits earned on a quarter system retain a quantity of four credits when transferring to PSU?",S12,B,unit-systems
+T040,"Without an institution-specific equivalency evaluation, do the supplied transfer-policy excerpts establish whether an outside course called Chemistry 120 will be accepted as a specific PSU course?",S12,B,missing-equivalency
+T041,Does PSU’s published general transfer policy allow remedial or developmental college coursework to transfer as degree credit?,S12,B,explicit-exclusion
+T042,A student completed 8 of 13 attempted credits. Does that fall below PSU’s 67% SAP completion requirement even if the student’s GPA is above the minimum?,S13,B,calculation-and-conjunction
+T043,"If a student meets the SAP GPA threshold but has completed only half of their attempted credits, does that satisfy all SAP progress criteria?",S13,B,multiple-conditions
+T044,A student in Suspended financial-aid status files an appeal with supporting documentation. Do the supplied excerpts establish that this particular appeal will be approved?,S13,B,missing-outcome
+T045,"For purposes of SAP GPA calculation, are nonstandard marks such as W and P excluded from the GPA computation?",S13,B,distinct-metrics
+T046,Do PSU Challenge Exam and Prior Learning Portfolio credits count toward the 45-credit Pass limit while CLEP and Military credits are exempt from that particular cap?,S14,B,category-exceptions
+T047,"Under the CPL policy, can PSU Challenge Exam credit be counted toward the PSU residence-credit requirement?",S14,B,residency-exclusion
+T048,"Without a rule from an individual academic major, can the general CPL policy establish that a specific capstone requirement in that major accepts Portfolio credit?",S14,B,missing-program-constraint
+T049,Is the total application charge for a PSU degree exactly $30 including the required service charge?,S15,B,fee-calculation
+T050,"A student has filed a degree application, but the date their degree will be validated and conferred is not provided. Can the supplied application rules determine the exact calendar date this student’s diploma will be mailed?",S15,B,missing-date-input
